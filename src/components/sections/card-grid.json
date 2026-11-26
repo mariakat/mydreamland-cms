@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_sections_card_grids",
+  "info": {
+    "displayName": "Κάρτες",
+    "icon": "grid",
+    "description": "Τίτλος και πλέγμα από κάρτες (π.χ. «Τι θα βρεις εδώ»)"
+  },
+  "options": {},
+  "attributes": {
+    "kicker": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "cards": {
+      "type": "component",
+      "repeatable": true,
+      "component": "sections.card"
+    }
+  }
+}

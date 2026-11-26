@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_sections_stories",
+  "info": {
+    "displayName": "Ιστορία (κείμενο με απόφθεγμα)",
+    "icon": "feather",
+    "description": "Κείμενο με τίτλο και, προαιρετικά, ένα απόφθεγμα στο ροζ κουτί δίπλα του"
+  },
+  "options": {},
+  "attributes": {
+    "kicker": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "body": {
+      "type": "blocks"
+    },
+    "quote": {
+      "type": "text"
+    },
+    "quoteLabel": {
+      "type": "string"
+    }
+  }
+}
