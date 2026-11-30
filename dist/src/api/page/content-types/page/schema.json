@@ -1,0 +1,54 @@
+{
+    "kind": "collectionType",
+    "collectionName": "pages",
+    "info": {
+        "singularName": "page",
+        "pluralName": "pages",
+        "displayName": "Σελίδα",
+        "description": "Σταθερές σελίδες του site (Σχετικά, Επικοινωνία κ.λπ.), φτιαγμένες από ενότητες"
+    },
+    "options": {
+        "draftAndPublish": true
+    },
+    "pluginOptions": {},
+    "attributes": {
+        "title": {
+            "type": "string",
+            "required": true
+        },
+        "slug": {
+            "type": "uid",
+            "targetField": "title",
+            "required": true
+        },
+        "layout": {
+            "type": "enumeration",
+            "enum": [
+                "full",
+                "reading"
+            ],
+            "default": "full",
+            "required": true
+        },
+        "seoDescription": {
+            "type": "text"
+        },
+        "blocks": {
+            "type": "dynamiczone",
+            "components": [
+                "sections.hero",
+                "sections.story",
+                "sections.card-grid",
+                "sections.cta",
+                "blocks.text",
+                "blocks.image",
+                "blocks.gallery",
+                "blocks.quote",
+                "blocks.divider",
+                "blocks.instagram",
+                "blocks.youtube",
+                "blocks.spotify"
+            ]
+        }
+    }
+}

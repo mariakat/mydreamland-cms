@@ -173,6 +173,91 @@ export interface BlogReviewCard extends Struct.ComponentSchema {
   };
 }
 
+export interface SectionsCard extends Struct.ComponentSchema {
+  collectionName: 'components_sections_cards';
+  info: {
+    description: '\u039C\u03AF\u03B1 \u03BA\u03AC\u03C1\u03C4\u03B1 \u03BC\u03B5 \u03B5\u03B9\u03BA\u03BF\u03BD\u03AF\u03B4\u03B9\u03BF, \u03C4\u03AF\u03C4\u03BB\u03BF, \u03C3\u03CD\u03BD\u03C4\u03BF\u03BC\u03BF \u03BA\u03B5\u03AF\u03BC\u03B5\u03BD\u03BF \u03BA\u03B1\u03B9 \u03C0\u03C1\u03BF\u03B1\u03B9\u03C1\u03B5\u03C4\u03B9\u03BA\u03CC \u03C3\u03CD\u03BD\u03B4\u03B5\u03C3\u03BC\u03BF';
+    displayName: '\u039A\u03AC\u03C1\u03C4\u03B1';
+    icon: 'apps';
+  };
+  attributes: {
+    icon: Schema.Attribute.Enumeration<
+      ['pen', 'book', 'notebook', 'camera', 'film', 'heart']
+    > &
+      Schema.Attribute.DefaultTo<'pen'>;
+    text: Schema.Attribute.Text;
+    title: Schema.Attribute.String & Schema.Attribute.Required;
+    url: Schema.Attribute.String;
+  };
+}
+
+export interface SectionsCardGrid extends Struct.ComponentSchema {
+  collectionName: 'components_sections_card_grids';
+  info: {
+    description: '\u03A4\u03AF\u03C4\u03BB\u03BF\u03C2 \u03BA\u03B1\u03B9 \u03C0\u03BB\u03AD\u03B3\u03BC\u03B1 \u03B1\u03C0\u03CC \u03BA\u03AC\u03C1\u03C4\u03B5\u03C2 (\u03C0.\u03C7. \u00AB\u03A4\u03B9 \u03B8\u03B1 \u03B2\u03C1\u03B5\u03B9\u03C2 \u03B5\u03B4\u03CE\u00BB)';
+    displayName: '\u039A\u03AC\u03C1\u03C4\u03B5\u03C2';
+    icon: 'grid';
+  };
+  attributes: {
+    cards: Schema.Attribute.Component<'sections.card', true>;
+    kicker: Schema.Attribute.String;
+    title: Schema.Attribute.String;
+  };
+}
+
+export interface SectionsCta extends Struct.ComponentSchema {
+  collectionName: 'components_sections_ctas';
+  info: {
+    description: '\u039A\u03B5\u03BD\u03C4\u03C1\u03B1\u03C1\u03B9\u03C3\u03BC\u03AD\u03BD\u03BF\u03C2 \u03C4\u03AF\u03C4\u03BB\u03BF\u03C2, \u03BA\u03B5\u03AF\u03BC\u03B5\u03BD\u03BF \u03BA\u03B1\u03B9 \u03BC\u03AD\u03C7\u03C1\u03B9 \u03B4\u03CD\u03BF \u03BA\u03BF\u03C5\u03BC\u03C0\u03B9\u03AC \u03C3\u03C4\u03BF \u03BA\u03AC\u03C4\u03C9 \u03BC\u03AD\u03C1\u03BF\u03C2 \u03C4\u03B7\u03C2 \u03C3\u03B5\u03BB\u03AF\u03B4\u03B1\u03C2';
+    displayName: '\u039A\u03AC\u03BB\u03B5\u03C3\u03BC\u03B1 (CTA)';
+    icon: 'cursor';
+  };
+  attributes: {
+    primaryLabel: Schema.Attribute.String;
+    primaryUrl: Schema.Attribute.String;
+    secondaryLabel: Schema.Attribute.String;
+    secondaryUrl: Schema.Attribute.String;
+    text: Schema.Attribute.Text;
+    title: Schema.Attribute.String;
+  };
+}
+
+export interface SectionsHero extends Struct.ComponentSchema {
+  collectionName: 'components_sections_heroes';
+  info: {
+    description: '\u039C\u03B5\u03B3\u03AC\u03BB\u03B7 \u03B5\u03B9\u03C3\u03B1\u03B3\u03C9\u03B3\u03AE \u03C3\u03C4\u03B7\u03BD \u03BA\u03BF\u03C1\u03C5\u03C6\u03AE \u03C4\u03B7\u03C2 \u03C3\u03B5\u03BB\u03AF\u03B4\u03B1\u03C2: \u03C4\u03AF\u03C4\u03BB\u03BF\u03C2, \u03C5\u03C0\u03CC\u03C4\u03B9\u03C4\u03BB\u03BF\u03C2, \u03BA\u03BF\u03C5\u03BC\u03C0\u03B9\u03AC \u03BA\u03B1\u03B9 \u03B5\u03B9\u03BA\u03CC\u03BD\u03B1';
+    displayName: '\u0395\u03B9\u03C3\u03B1\u03B3\u03C9\u03B3\u03AE (Hero)';
+    icon: 'layout';
+  };
+  attributes: {
+    image: Schema.Attribute.Media<'images'>;
+    kicker: Schema.Attribute.String;
+    primaryLabel: Schema.Attribute.String;
+    primaryUrl: Schema.Attribute.String;
+    secondaryLabel: Schema.Attribute.String;
+    secondaryUrl: Schema.Attribute.String;
+    subtitle: Schema.Attribute.Text;
+    tagline: Schema.Attribute.String;
+    title: Schema.Attribute.String & Schema.Attribute.Required;
+  };
+}
+
+export interface SectionsStory extends Struct.ComponentSchema {
+  collectionName: 'components_sections_stories';
+  info: {
+    description: '\u039A\u03B5\u03AF\u03BC\u03B5\u03BD\u03BF \u03BC\u03B5 \u03C4\u03AF\u03C4\u03BB\u03BF \u03BA\u03B1\u03B9, \u03C0\u03C1\u03BF\u03B1\u03B9\u03C1\u03B5\u03C4\u03B9\u03BA\u03AC, \u03AD\u03BD\u03B1 \u03B1\u03C0\u03CC\u03C6\u03B8\u03B5\u03B3\u03BC\u03B1 \u03C3\u03C4\u03BF \u03C1\u03BF\u03B6 \u03BA\u03BF\u03C5\u03C4\u03AF \u03B4\u03AF\u03C0\u03BB\u03B1 \u03C4\u03BF\u03C5';
+    displayName: '\u0399\u03C3\u03C4\u03BF\u03C1\u03AF\u03B1 (\u03BA\u03B5\u03AF\u03BC\u03B5\u03BD\u03BF \u03BC\u03B5 \u03B1\u03C0\u03CC\u03C6\u03B8\u03B5\u03B3\u03BC\u03B1)';
+    icon: 'feather';
+  };
+  attributes: {
+    body: Schema.Attribute.Blocks;
+    kicker: Schema.Attribute.String;
+    quote: Schema.Attribute.Text;
+    quoteLabel: Schema.Attribute.String;
+    title: Schema.Attribute.String;
+  };
+}
+
 declare module '@strapi/strapi' {
   export namespace Public {
     export interface ComponentSchemas {
@@ -187,6 +272,11 @@ declare module '@strapi/strapi' {
       'blocks.text': BlocksText;
       'blocks.youtube': BlocksYoutube;
       'blog.review-card': BlogReviewCard;
+      'sections.card': SectionsCard;
+      'sections.card-grid': SectionsCardGrid;
+      'sections.cta': SectionsCta;
+      'sections.hero': SectionsHero;
+      'sections.story': SectionsStory;
     }
   }
 }

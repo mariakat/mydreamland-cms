@@ -1,0 +1,33 @@
+{
+    "collectionName": "components_sections_cards",
+    "info": {
+        "displayName": "Κάρτα",
+        "icon": "apps",
+        "description": "Μία κάρτα με εικονίδιο, τίτλο, σύντομο κείμενο και προαιρετικό σύνδεσμο"
+    },
+    "options": {},
+    "attributes": {
+        "icon": {
+            "type": "enumeration",
+            "enum": [
+                "pen",
+                "book",
+                "notebook",
+                "camera",
+                "film",
+                "heart"
+            ],
+            "default": "pen"
+        },
+        "title": {
+            "type": "string",
+            "required": true
+        },
+        "text": {
+            "type": "text"
+        },
+        "url": {
+            "type": "string"
+        }
+    }
+}

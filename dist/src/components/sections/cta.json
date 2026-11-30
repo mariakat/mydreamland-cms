@@ -1,0 +1,29 @@
+{
+    "collectionName": "components_sections_ctas",
+    "info": {
+        "displayName": "Κάλεσμα (CTA)",
+        "icon": "cursor",
+        "description": "Κεντραρισμένος τίτλος, κείμενο και μέχρι δύο κουμπιά στο κάτω μέρος της σελίδας"
+    },
+    "options": {},
+    "attributes": {
+        "title": {
+            "type": "string"
+        },
+        "text": {
+            "type": "text"
+        },
+        "primaryLabel": {
+            "type": "string"
+        },
+        "primaryUrl": {
+            "type": "string"
+        },
+        "secondaryLabel": {
+            "type": "string"
+        },
+        "secondaryUrl": {
+            "type": "string"
+        }
+    }
+}
