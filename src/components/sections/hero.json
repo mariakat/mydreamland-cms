@@ -1,0 +1,43 @@
+{
+  "collectionName": "components_sections_heroes",
+  "info": {
+    "displayName": "Εισαγωγή (Hero)",
+    "icon": "layout",
+    "description": "Μεγάλη εισαγωγή στην κορυφή της σελίδας: τίτλος, υπότιτλος, κουμπιά και εικόνα"
+  },
+  "options": {},
+  "attributes": {
+    "kicker": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "subtitle": {
+      "type": "text"
+    },
+    "tagline": {
+      "type": "string"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "primaryLabel": {
+      "type": "string"
+    },
+    "primaryUrl": {
+      "type": "string"
+    },
+    "secondaryLabel": {
+      "type": "string"
+    },
+    "secondaryUrl": {
+      "type": "string"
+    }
+  }
+}
