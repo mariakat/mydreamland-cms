@@ -514,6 +514,35 @@ export interface ApiArticleArticle extends Struct.CollectionTypeSchema {
   };
 }
 
+export interface ApiCurrentlyCurrently extends Struct.SingleTypeSchema {
+  collectionName: 'currentlies';
+  info: {
+    description: 'Widget \u03BC\u03B5 \u03CC\u03C3\u03B1 \u03B4\u03B9\u03B1\u03B2\u03AC\u03B6\u03C9, \u03B2\u03BB\u03AD\u03C0\u03C9, \u03B1\u03BA\u03BF\u03CD\u03C9, \u03B3\u03C1\u03AC\u03C6\u03C9 \u03B1\u03C5\u03C4\u03AE \u03C4\u03B7\u03BD \u03C0\u03B5\u03C1\u03AF\u03BF\u03B4\u03BF (\u03B1\u03C1\u03C7\u03B9\u03BA\u03AE \u03BA\u03B1\u03B9 \u03A3\u03C7\u03B5\u03C4\u03B9\u03BA\u03AC)';
+    displayName: '\u0391\u03C5\u03C4\u03AE \u03C4\u03B7 \u03C3\u03C4\u03B9\u03B3\u03BC\u03AE';
+    pluralName: 'currentlies';
+    singularName: 'currently';
+  };
+  options: {
+    draftAndPublish: false;
+  };
+  attributes: {
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    items: Schema.Attribute.Component<'widgets.currently-item', true>;
+    locale: Schema.Attribute.String & Schema.Attribute.Private;
+    localizations: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::currently.currently'
+    > &
+      Schema.Attribute.Private;
+    publishedAt: Schema.Attribute.DateTime;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+  };
+}
+
 export interface ApiPagePage extends Struct.CollectionTypeSchema {
   collectionName: 'pages';
   info: {
@@ -532,6 +561,7 @@ export interface ApiPagePage extends Struct.CollectionTypeSchema {
         'sections.story',
         'sections.card-grid',
         'sections.cta',
+        'sections.currently-widget',
         'blocks.text',
         'blocks.image',
         'blocks.gallery',
@@ -1134,6 +1164,7 @@ declare module '@strapi/strapi' {
       'admin::transfer-token-permission': AdminTransferTokenPermission;
       'admin::user': AdminUser;
       'api::article.article': ApiArticleArticle;
+      'api::currently.currently': ApiCurrentlyCurrently;
       'api::page.page': ApiPagePage;
       'api::site-setting.site-setting': ApiSiteSettingSiteSetting;
       'api::tag.tag': ApiTagTag;

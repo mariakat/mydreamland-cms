@@ -1,0 +1,21 @@
+{
+  "kind": "singleType",
+  "collectionName": "currentlies",
+  "info": {
+    "singularName": "currently",
+    "pluralName": "currentlies",
+    "displayName": "Αυτή τη στιγμή",
+    "description": "Widget με όσα διαβάζω, βλέπω, ακούω, γράφω αυτή την περίοδο (αρχική και Σχετικά)"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "items": {
+      "type": "component",
+      "repeatable": true,
+      "component": "widgets.currently-item"
+    }
+  }
+}

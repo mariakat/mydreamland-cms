@@ -222,6 +222,18 @@ export interface SectionsCta extends Struct.ComponentSchema {
   };
 }
 
+export interface SectionsCurrentlyWidget extends Struct.ComponentSchema {
+  collectionName: 'components_sections_currently_widgets';
+  info: {
+    description: '\u0395\u03BC\u03C6\u03B1\u03BD\u03AF\u03B6\u03B5\u03B9 \u03C4\u03BF widget \u00AB\u0391\u03C5\u03C4\u03AE \u03C4\u03B7 \u03C3\u03C4\u03B9\u03B3\u03BC\u03AE\u00BB. \u03A4\u03B1 \u03C3\u03C4\u03BF\u03B9\u03C7\u03B5\u03AF\u03B1 \u03C4\u03BF\u03C5 \u03B1\u03BB\u03BB\u03AC\u03B6\u03BF\u03C5\u03BD \u03B1\u03C0\u03CC \u03C4\u03BF \u00AB\u0391\u03C5\u03C4\u03AE \u03C4\u03B7 \u03C3\u03C4\u03B9\u03B3\u03BC\u03AE\u00BB \u03C3\u03C4\u03BF \u03BC\u03B5\u03BD\u03BF\u03CD, \u03CC\u03C7\u03B9 \u03B5\u03B4\u03CE';
+    displayName: '\u0391\u03C5\u03C4\u03AE \u03C4\u03B7 \u03C3\u03C4\u03B9\u03B3\u03BC\u03AE (widget)';
+    icon: 'heart';
+  };
+  attributes: {
+    title: Schema.Attribute.String;
+  };
+}
+
 export interface SectionsHero extends Struct.ComponentSchema {
   collectionName: 'components_sections_heroes';
   info: {
@@ -258,6 +270,23 @@ export interface SectionsStory extends Struct.ComponentSchema {
   };
 }
 
+export interface WidgetsCurrentlyItem extends Struct.ComponentSchema {
+  collectionName: 'components_widgets_currently_items';
+  info: {
+    description: '\u039C\u03AF\u03B1 \u03B3\u03C1\u03B1\u03BC\u03BC\u03AE \u03C4\u03BF\u03C5 widget: \u03C4\u03B9 \u03BA\u03AC\u03BD\u03C9 (\u03C4\u03CD\u03C0\u03BF\u03C2) \u03BA\u03B1\u03B9 \u03BF \u03C4\u03AF\u03C4\u03BB\u03BF\u03C2';
+    displayName: '\u0393\u03C1\u03B1\u03BC\u03BC\u03AE \u00AB\u0391\u03C5\u03C4\u03AE \u03C4\u03B7 \u03C3\u03C4\u03B9\u03B3\u03BC\u03AE\u00BB';
+    icon: 'heart';
+  };
+  attributes: {
+    kind: Schema.Attribute.Enumeration<
+      ['reading', 'watching', 'listening', 'writing', 'playing']
+    > &
+      Schema.Attribute.Required &
+      Schema.Attribute.DefaultTo<'reading'>;
+    title: Schema.Attribute.String & Schema.Attribute.Required;
+  };
+}
+
 declare module '@strapi/strapi' {
   export namespace Public {
     export interface ComponentSchemas {
@@ -275,8 +304,10 @@ declare module '@strapi/strapi' {
       'sections.card': SectionsCard;
       'sections.card-grid': SectionsCardGrid;
       'sections.cta': SectionsCta;
+      'sections.currently-widget': SectionsCurrentlyWidget;
       'sections.hero': SectionsHero;
       'sections.story': SectionsStory;
+      'widgets.currently-item': WidgetsCurrentlyItem;
     }
   }
 }
