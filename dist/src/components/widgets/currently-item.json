@@ -1,0 +1,21 @@
+{
+    "collectionName": "components_widgets_currently_items",
+    "info": {
+        "displayName": "Γραμμή «Αυτή τη στιγμή»",
+        "icon": "heart",
+        "description": "Μία γραμμή του widget: τι κάνω (τύπος) και ο τίτλος"
+    },
+    "options": {},
+    "attributes": {
+        "kind": {
+            "type": "enumeration",
+            "enum": ["reading", "watching", "listening", "writing", "playing"],
+            "default": "reading",
+            "required": true
+        },
+        "title": {
+            "type": "string",
+            "required": true
+        }
+    }
+}

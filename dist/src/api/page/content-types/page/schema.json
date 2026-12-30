@@ -40,6 +40,7 @@
                 "sections.story",
                 "sections.card-grid",
                 "sections.cta",
+                "sections.currently-widget",
                 "blocks.text",
                 "blocks.image",
                 "blocks.gallery",

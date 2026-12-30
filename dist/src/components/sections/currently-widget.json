@@ -1,0 +1,14 @@
+{
+    "collectionName": "components_sections_currently_widgets",
+    "info": {
+        "displayName": "Αυτή τη στιγμή (widget)",
+        "icon": "heart",
+        "description": "Εμφανίζει το widget «Αυτή τη στιγμή». Τα στοιχεία του αλλάζουν από το «Αυτή τη στιγμή» στο μενού, όχι εδώ"
+    },
+    "options": {},
+    "attributes": {
+        "title": {
+            "type": "string"
+        }
+    }
+}
